@@ -1,12 +1,12 @@
 import { Module } from "@nestjs/common";
 import { ConfigModule } from "@nestjs/config";
-import { FootballPlayersModule } from "./football_players/football_players.module";
+import { CarsModule } from "./cars/cars.module";
 // import { TypeOrmModule } from "@nestjs/typeorm";
 
 @Module({
   imports: [
     ConfigModule.forRoot({ envFilePath: ".env", isGlobal: true }),
-    FootballPlayersModule,
+    CarsModule,
     // TypeOrmModule.forRoot({
     //   type: "postgres",
     //   host: "localhost",
